@@ -11,3 +11,5 @@ Le dossier "models", puis les dossiers suivants (target0 et target1), servent à
 Le dossier "targets" contient le fichier qui compile les images à détecter. Le fichier doit être nommé : targets.mind
 
 Les sous-dossiers target0 et target1 définissent l’image à détecter (la première ou la deuxième), car on peut détecter plusieurs images sur la même page. Ici, j’en ai mis deux, mais on peut en ajouter davantage (il faut alors modifier le code HTML en conséquence).
+
+Me demander pour toute modification ou amélioration. 
